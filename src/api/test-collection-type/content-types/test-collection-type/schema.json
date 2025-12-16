@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "test_collection_types",
+  "info": {
+    "singularName": "test-collection-type",
+    "pluralName": "test-collection-types",
+    "displayName": "Test collection type"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "picture": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
